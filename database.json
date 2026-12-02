@@ -118,16 +118,14 @@
       "projects": [
         {
           "title": "Mandate Desk (In progress)",
-          "desc": "A Python and Streamlit desk that monitors a private-wealth portfolio against its Investment Policy Statement. It flags allocation drift and hard-limit breaches, attributes performance versus the policy benchmark, measures risk through historical VaR and CVaR, a March 2020 stress test, GARCH volatility and a Monte Carlo loss-limit check, and proposes cost-aware rebalance trades, then writes a one-page Investment Committee memo. Built on Bloomberg market data for Indian equity, government bonds, gold and cash.",
+          "desc": "Python and Streamlit dashboard that monitors a private-wealth portfolio against its Investment Policy Statement: drift and limit checks, performance attribution, a risk pack (VaR/CVaR, stress test, GARCH, Monte Carlo) and cost-aware rebalance trades, written up as a one-page Investment Committee memo.",
           "tags": [
             "In progress",
             "Python",
             "Streamlit",
             "Asset Allocation",
-            "Risk",
-            "Bloomberg"
-          ],
-          "image": "assets/projects/mandate-desk.jpg"
+            "Risk"
+          ]
         }
       ]
     },

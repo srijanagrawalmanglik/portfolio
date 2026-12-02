@@ -182,9 +182,6 @@
                             <h3 class="project-title">
                                 <%= proj.title %>
                             </h3>
-                            <% if (proj.image) { %>
-                                <img class="project-image" src="<%= proj.image %>" alt="<%= proj.title %>">
-                            <% } %>
                             <p class="project-desc">
                                 <%= proj.desc %>
                             </p>
@@ -193,6 +190,9 @@
                                     <span>#<%= tag %></span>
                                     <% }) %>
                             </div>
+                            <% if (proj.link) { %>
+                                <a href="<%= proj.link %>" target="_blank" rel="noopener" class="btn" style="margin-top: 1.5rem;">Live demo</a>
+                            <% } %>
                         </div>
                         <% }) %>
                             <% } %>
