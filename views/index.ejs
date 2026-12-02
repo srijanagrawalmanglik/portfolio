@@ -182,6 +182,9 @@
                             <h3 class="project-title">
                                 <%= proj.title %>
                             </h3>
+                            <% if (proj.image) { %>
+                                <img class="project-image" src="<%= proj.image %>" alt="<%= proj.title %>">
+                            <% } %>
                             <p class="project-desc">
                                 <%= proj.desc %>
                             </p>
