@@ -86,15 +86,15 @@
     ],
     "projects": [
       {
-        "title": "Mandate Desk (In progress)",
+        "title": "Mandate Desk",
         "desc": "Python and Streamlit dashboard that monitors a private-wealth portfolio against its Investment Policy Statement: drift and limit checks, performance attribution, a risk pack (VaR/CVaR, stress test, GARCH, Monte Carlo) and cost-aware rebalance trades, written up as a one-page Investment Committee memo.",
         "tags": [
-          "In progress",
           "Python",
           "Streamlit",
           "Asset Allocation",
           "Risk"
-        ]
+        ],
+        "link": "https://mandate-desk.onrender.com"
       }
     ]
   },
